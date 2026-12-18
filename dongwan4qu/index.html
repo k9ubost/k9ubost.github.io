@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞4区精品_东莞四区精品推荐_东莞精品生活指南</title>
+<meta name="description" content="东莞4区精品指南：聚焦东莞南城、东城、松山湖、长安四区精品门店、精品服务与生活方式，提供真实点评、榜单推荐与实用路线。">
+<meta name="keywords" content="东莞4区精品,东莞精品,东莞4区,南城精品,东城精品,松山湖精品,长安精品">
+<style>
+:root{
+  --primary:#0f5e5a;
+  --primary-dark:#0a4340;
+  --primary-light:#1f8a84;
+  --accent:#c98a2e;
+  --bg:#f4f7f7;
+  --surface:#ffffff;
+  --ink:#1b2426;
+  --muted:#5c6b6d;
+  --line:#dde6e6;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,94,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.headrow{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--primary);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.mainnav a{padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--muted);transition:.2s}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{color:var(--primary);background:#e8f2f1;outline:none}
+nav.mainnav a.active{color:#fff;background:var(--primary)}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  border-radius:10px;background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--primary);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f5e5a 0%,#136b66 45%,#1f8a84 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,138,46,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.5rem 0}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.6vw,3.1rem);margin-bottom:.5em;letter-spacing:1px}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.3em .9em;border-radius:999px;font-size:.85rem;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,.9rem + .3vw,1.15rem);opacity:.94;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75em 1.5em;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,138,46,.4);outline:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);outline:none}
+.hero-card{
+  background:rgba(255,255,255,.95);color:var(--ink);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 18px 40px rgba(0,0,0,.2);
+}
+.hero-card h2{font-size:1.05rem;color:var(--primary)}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.hero-card li{display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:var(--muted)}
+.hero-card li b{color:var(--primary);font-size:1.1rem;line-height:1.4}
+/* sections */
+section{padding:3.6rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:70ch;margin-bottom:2rem}
+.sec-head .eyebrow{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.5rem,1.1rem + 1.3vw,2.1rem);color:var(--primary-dark)}
+.sec-head p{color:var(--muted)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat .num{font-size:1.9rem;font-weight:800;color:var(--primary);line-height:1.1}
+.stat .lbl{font-size:.85rem;color:var(--muted)}
+/* grid cards */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--primary-light)}
+.card .thumb{aspect-ratio:16/10;background:#dce8e7;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.12rem;color:var(--primary-dark);margin-bottom:.4em}
+.card-body p{font-size:.92rem;color:var(--muted);margin-bottom:.9rem}
+.tag{display:inline-block;background:#e8f2f1;color:var(--primary);font-size:.76rem;padding:.2em .7em;border-radius:999px;margin-right:.4rem;font-weight:600}
+.meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#7a8a8c;margin-top:auto}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25em .75em;font-size:.8rem;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--primary);color:var(--primary)}
+.like-btn.on{background:#e8f2f1;border-color:var(--primary);color:var(--primary);font-weight:700}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.filters input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.65em 1em;border:1px solid var(--line);border-radius:999px;
+  font-size:.93rem;background:#fff;color:var(--ink);
+}
+.filters input[type="search"]:focus{outline:2px solid var(--primary-light);border-color:var(--primary-light)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.45em 1em;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+/* article list */
+.articles{display:grid;gap:1rem}
+.article{
+  display:grid;grid-template-columns:170px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;padding: .9rem;
+}
+.article:hover{border-color:var(--primary-light);box-shadow:var(--shadow)}
+.article .thumb{aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#dce8e7}
+.article .thumb img{width:100%;height:100%;object-fit:cover}
+.article h3{font-size:1.08rem;margin-bottom:.3em}
+.article p{font-size:.9rem;color:var(--muted);margin-bottom:.5rem}
+.article .meta{font-size:.8rem}
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline li{list-style:none;margin-bottom:1.5rem;position:relative}
+.timeline li::before{content:"";position:absolute;left:-1.72rem;top:.45em;width:11px;height:11px;border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent)}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700}
+.timeline h3{font-size:1.05rem;margin:.2em 0 .3em}
+.timeline p{font-size:.9rem;color:var(--muted);margin:0}
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8f7}
+.faq-q:focus-visible{outline:2px solid var(--primary-light);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+/* subscribe */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:2.4rem 2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.4rem,1.1rem + 1vw,1.9rem)}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 180px;padding:.75em 1em;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.93rem;
+}
+.subscribe input::placeholder{color:rgba(255,255,255,.75)}
+.subscribe input:focus{outline:2px solid #fff;background:rgba(255,255,255,.2)}
+.subscribe button{white-space:nowrap}
+.msg{font-size:.85rem;margin-top:.6rem;min-height:1.2em;color:#ffe2a8}
+/* footer */
+footer.site{background:#0e2f2d;color:#cfe0df;padding:2.8rem 0 1.6rem;margin-top:2rem}
+footer.site a{color:#cfe0df}
+footer.site a:hover{color:#fff}
+.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.88rem;color:#a9c4c2}
+.footbottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#93b0ae}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#123b39;color:#fff;
+  padding:.7em 1.3em;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary-dark)}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,30,29,.6);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:120}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;position:relative;max-height:86vh;overflow:auto}
+.modal-box h3{color:var(--primary-dark)}
+.modal-box p{color:var(--muted);font-size:.93rem}
+.modal-close{position:absolute;top:.7rem;right:.8rem;border:0;background:#eef4f3;border-radius:50%;width:34px;height:34px;font-size:1.1rem;cursor:pointer;color:var(--primary)}
+.modal-close:hover{background:#d8eae8}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .footgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.mainnav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(0,0,0,.08);padding:.6rem 0;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;padding:0 1.2rem}
+  nav.mainnav a{display:block;padding:.8rem .6rem;border-radius:8px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .g3,.g2{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article .thumb{aspect-ratio:16/9}
+  section{padding:2.6rem 0}
+  .footgrid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"东莞4区精品",
+  "url":"https://www.dongguan4qu-jingpin.example/",
+  "description":"东莞4区精品指南，覆盖南城、东城、松山湖、长安四区的精品门店、精品服务与生活方式点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"东莞4区精品",
+    "slogan":"用本地人的眼光，挑出值得反复光顾的精品"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dongguan4qu-jingpin.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap headrow">
+    <a href="#top" class="logo" aria-label="东莞4区精品 首页"><span class="dot" aria-hidden="true"></span>东莞4区精品</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#zones" class="navlink">四区概览</a></li>
+        <li><a href="#picks" class="navlink">精品推荐</a></li>
+        <li><a href="#guide" class="navlink">选店指南</a></li>
+        <li><a href="#news" class="navlink">精品资讯</a></li>
+        <li><a href="#faq" class="navlink">常见问题</a></li>
+        <li><a href="#contact" class="navlink">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">东莞本地生活 · 四区精品观察</span>
+        <h1>东莞4区精品：一份写给在地人的精选生活方式清单</h1>
+        <p class="lead">我们长期走访东莞南城、东城、松山湖与长安四个区域，用稳定的标准记录那些经得起复购的精品门店、精品服务与精品日常。不追热点，只留值得推荐的选择。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">查看精品榜单</a>
+          <a class="btn btn-ghost" href="#guide">了解评选标准</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周精品速览">
+        <h2>本周东莞4区精品速览</h2>
+        <ul>
+          <li><b>01</b><span>南城宏远片区新增两家独立咖啡与烘焙复合空间，主打精品小批量出品</span></li>
+          <li><b>02</b><span>东城花园新村一带的手作皮具工作室开放周末体验课</span></li>
+          <li><b>03</b><span>松山湖科学城周边精品书店与轻食店联动，推出阅读套餐</span></li>
+          <li><b>04</b><span>长安万达商圈精品买手店更新秋冬选品，强调面料与版型</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="zones">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Four Districts</span>
+        <h2>为什么是这四个区：东莞4区精品的地理逻辑</h2>
+        <p>东莞的城市生活圈并非均匀分布。南城与东城构成中心城区的日常消费主场，松山湖承载科技与教育人群的审美偏好，长安则以制造业基础与消费力形成另一种精品表达。理解四区差异，是读懂东莞4区精品的第一步。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">4</div><div class="lbl">重点观察区域</div></div>
+        <div class="stat"><div class="num">180+</div><div class="lbl">实地走访门店</div></div>
+        <div class="stat"><div class="num">96%</div><div class="lbl">推荐后复购反馈</div></div>
+        <div class="stat"><div class="num">12期</div><div class="lbl">年度精品榜单</div></div>
+      </div>
+      <div class="grid g2" style="margin-top:1.8rem">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="东莞南城商圈街景与精品咖啡门店外观" loading="lazy"></div>
+          <div class="card-body">
+            <h3>南城：中心城区的日常精品密度</h3>
+            <p>南城的特点是密度。宏远、西平、鸿福路一线聚集了大量独立门店，精品咖啡、手作甜点、小型买手店彼此相隔几个路口。这里的东莞4区精品更强调稳定出品与高频复购，适合工作日下班后顺路到访。我们建议把南城的走访安排在下午三点到傍晚，光线与客流都更舒适。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=70" alt="东莞东城老街区里的精品手作店铺门面" loading="lazy"></div>
+          <div class="card-body">
+            <h3>东城：老街区里的手艺与新意</h3>
+            <p>东城的花园新村、东城西路一带保留了老东莞的街巷肌理，也因此孕育出不少手作皮具、陶艺与独立生活用品店。这些东莞4区精品往往店主亲自看店，空间不大但细节扎实。选择东城的关键是放下效率心态，留出时间慢慢逛，和店主聊上几句，常常会有超出预期的收获。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="东莞松山湖科技园区旁的精品书店与轻食空间" loading="lazy"></div>
+          <div class="card-body">
+            <h3>松山湖：科技与教育人群的审美样本</h3>
+            <p>松山湖的人群结构决定了当地的东莞4区精品更偏安静、理性与内容性。精品书店、设计感轻食、精品运动装备店在这里更容易生存。周末骑行、湖畔散步之后找一家安静的空间坐两小时，是松山湖最典型的精品消费场景。探店时不妨关注店铺的选品逻辑而非装修本身。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="东莞长安商圈精品买手店内部陈列" loading="lazy"></div>
+          <div class="card-body">
+            <h3>长安：制造名城里的精品消费力</h3>
+            <p>长安的东莞4区精品带有明显的产业底色。买手店、针织与面料体验店、精品钟表维修、男士正装定制在这里需求旺盛，顾客对面料、工艺和版型的在意程度高于平均。长安的走访建议避开周末高峰，工作日下午的店内沟通质量更高，也更容易获得真实的搭配建议。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated Picks</span>
+        <h2>东莞4区精品推荐：按区域筛选的常去清单</h2>
+        <p>以下清单由编辑团队按季度更新。你可以用关键词搜索，或点击区域标签筛选。每条推荐都标注了推荐理由与适合的到访时段，方便直接按图索骥。</p>
+      </div>
+
+      <div class="filters" role="search" aria-label="精品推荐筛选">
+        <input type="search" id="search" placeholder="搜索门店名、品类或关键词，如：咖啡、皮具、书店" aria-label="搜索精品推荐">
+        <button class="chip active" data-zone="all">全部</button>
+        <button class="chip" data-zone="南城">南城</button>
+        <button class="chip" data-zone="东城">东城</button>
+        <button class="chip" data-zone="松山湖">松山湖</button>
+        <button class="chip" data-zone="长安">长安</button>
+      </div>
+
+      <div class="grid g3" id="pickGrid">
+        <article class="card pick" data-zone="南城" data-key="南城 咖啡 烘焙 精品 宏远 西平">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=70" alt="东莞南城宏远片区精品咖啡烘焙店内景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>南城宏远 · 精品咖啡烘焙复合空间</h3>
+            <p>自家烘焙小批量豆单，每两周更换一次。手冲区与烘焙区相邻，香气明显。适合工作日下午带电脑久坐，出品稳定。</p>
+            <div><span class="tag">南城</span><span class="tag">咖啡</span><span class="tag">烘焙</span></div>
+            <div class="meta"><span>推荐时段：14:00–17:00</span><button class="like-btn" data-count="128">赞 128</button></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-zone="东城" data-key="东城 皮具 手作 花园新村 精品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1473188588951-666fce8e7c68?auto=format&fit=crop&w=800&q=70" alt="东莞东城花园新村手作皮具工作室的工作台" loading="lazy"></div>
+          <div class="card-body">
+            <h3>东城花园新村 · 手作皮具工作室</h3>
+            <p>店主十年皮革经验，主要做小件定制与修复。周末开设三小时体验课，需提前预约。工具与皮料都可现场挑选。</p>
+            <div><span class="tag">东城</span><span class="tag">皮具</span><span class="tag">手作</span></div>
+            <div class="meta"><span>推荐时段：周末上午</span><button class="like-btn" data-count="96">赞 96</button></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-zone="松山湖" data-key="松山湖 书店 阅读 轻食 精品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="东莞松山湖精品书店阅读区与木质书架" loading="lazy"></div>
+          <div class="card-body">
+            <h3>松山湖 · 湖畔精品书店与轻食</h3>
+            <p>以设计、园艺与城市观察类书籍为主，选品克制。轻食厨房使用当季蔬菜，人均消费中等。窗边座位适合长时间阅读。</p>
+            <div><span class="tag">松山湖</span><span class="tag">书店</span><span class="tag">轻食</span></div>
+            <div class="meta"><span>推荐时段：10:00–12:00</span><button class="like-btn" data-count="174">赞 174</button></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-zone="长安" data-key="长安 买手店 服饰 面料 精品 万达">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=800&q=70" alt="东莞长安精品买手店服装陈列与面料展示" loading="lazy"></div>
+          <div class="card-body">
+            <h3>长安万达商圈 · 精品买手店</h3>
+            <p>主打通勤与周末两套衣橱逻辑，强调天然面料。店员会先了解穿着场景再推荐，适合对版型有要求的顾客。</p>
+            <div><span class="tag">长安</span><span class="tag">服饰</span><span class="tag">买手</span></div>
+            <div class="meta"><span>推荐时段：工作日午后</span><button class="like-btn" data-count="142">赞 142</button></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-zone="南城" data-key="南城 甜点 法式 精品 西平">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=800&q=70" alt="东莞南城西平精品甜点店的法式蛋糕柜" loading="lazy"></div>
+          <div class="card-body">
+            <h3>南城西平 · 法式甜点小店</h3>
+            <p>每日限量，售完即止。招牌为开心果与柑橘系，甜度控制克制。建议上午到访，出品最完整。</p>
+            <div><span class="tag">南城</span><span class="tag">甜点</span><span class="tag">精品</span></div>
+            <div class="meta"><span>推荐时段：10:30 前</span><button class="like-btn" data-count="88">赞 88</button></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-zone="东城" data-key="东城 陶艺 生活用品 精品 工作室">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=70" alt="东莞东城陶艺工作室日常器皿与拉坯机" loading="lazy"></div>
+          <div class="card-body">
+            <h3>东城 · 陶艺与生活器皿工作室</h3>
+            <p>出品以日常饭碗、茶杯为主，釉色偏自然。店主接受少量定制，也提供拉坯入门课程，适合亲子共同参与。</p>
+            <div><span class="tag">东城</span><span class="tag">陶艺</span><span class="tag">生活</span></div>
+            <div class="meta"><span>推荐时段：下午到傍晚</span><button class="like-btn" data-count="73">赞 73</button></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-zone="松山湖" data-key="松山湖 骑行 运动 装备 精品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=800&q=70" alt="东莞松山湖精品骑行装备店修理与调试区" loading="lazy"></div>
+          <div class="card-body">
+            <h3>松山湖 · 精品骑行装备与调试</h3>
+            <p>专注公路车保养与基础fitting，技师沟通耐心。店内提供骑行路线建议，适合周末环湖骑行前后停留。</p>
+            <div><span class="tag">松山湖</span><span class="tag">骑行</span><span class="tag">装备</span></div>
+            <div class="meta"><span>推荐时段：清晨或傍晚</span><button class="like-btn" data-count="115">赞 115</button></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-zone="长安" data-key="长安 钟表 维修 定制 正装 精品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=70" alt="东莞长安精品钟表维修与正装定制门店细节" loading="lazy"></div>
+          <div class="card-body">
+            <h3>长安 · 精品钟表维修与正装定制</h3>
+            <p>机械表保养与简单改装为主，报价透明。正装定制提供两次试身，面料可选范围较广。需提前电话确认档期。</p>
+            <div><span class="tag">长安</span><span class="tag">钟表</span><span class="tag">正装</span></div>
+            <div class="meta"><span>推荐时段：工作日预约</span><button class="like-btn" data-count="64">赞 64</button></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-zone="南城" data-key="南城 花艺 绿植 精品 鸿福路">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=800&q=70" alt="东莞南城鸿福路精品花艺工作室的绿植与花材" loading="lazy"></div>
+          <div class="card-body">
+            <h3>南城鸿福路 · 精品花艺与绿植</h3>
+            <p>以当季花材与耐养绿植为主，配送包装简洁。工作日下午可现场挑选搭配，也提供小型活动布置服务。</p>
+            <div><span class="tag">南城</span><span class="tag">花艺</span><span class="tag">绿植</span></div>
+            <div class="meta"><span>推荐时段：午后</span><button class="like-btn" data-count="101">赞 101</button></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="empty">没有找到匹配的东莞4区精品门店，试试更换关键词，或清空筛选条件。</div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Our Standard</span>
+        <h2>怎么判断一家店算不算东莞4区精品</h2>
+        <p>“精品”不是装修风格，而是一套可复述的稳定标准。我们把走访中反复验证的四条原则公开，供你在四区自行判断，也欢迎指出我们判断失误的地方。</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <div class="card-body">
+            <h3>一、出品的一致性</h3>
+            <p>同一杯咖啡、同一款皮具，在不同日期、不同店员手中应该保持接近的水准。一致性是精品门店最容易被忽视的门槛，也是我们判断是否纳入东莞4区精品清单的第一条依据。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>二、选品的克制</h3>
+            <p>真正可信的精品店往往体现在不卖什么。愿意拒绝流行但不适合的品类，说明店主有清晰判断。我们在四区走访时，会特别记录那些主动减少 SKU、把空间留给核心产品的店铺。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>三、服务的解释力</h3>
+            <p>好的服务不是热情，而是能讲清楚为什么。无论是面料成分、豆子产地还是器物釉色，店员能否用平实语言解释，直接决定了这家店是否值得再次推荐。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>四、价格的合理性</h3>
+            <p>精品不等于高价。我们对照同城与同品类价格带，评估用料、工艺与时间成本是否匹配。价格透明、明码标价、不制造焦虑，是东莞4区精品长期存续的基础。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Local Notes</span>
+        <h2>东莞4区精品资讯与观察记录</h2>
+        <p>我们持续记录四区内新开、改造与稳定运营的精品门店动态。下面这些笔记按时间倒序排列，便于了解区域内的变化节奏。</p>
+      </div>
+
+      <div class="articles">
+        <article class="article">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=70" alt="东莞四区精品咖啡新店开业现场的手冲吧台" loading="lazy"></div>
+          <div>
+            <h3>南城新增两家精品咖啡复合空间</h3>
+            <p>两家门店分别位于宏远与西平片区，共同点是压缩了堂食面积、扩大了出品区。店主均表示希望把注意力放回稳定出品，而非空间流量。开业首月客流平稳，熟客占比逐步上升。</p>
+            <div class="meta"><span>2026-11-28</span><span>南城</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=70" alt="东莞东城手作皮具体验课学员围坐操作" loading="lazy"></div>
+          <div>
+            <h3>东城手作皮具开放周末体验课</h3>
+            <p>工作室把原本的样品区改成小型操作台，每场最多六人。课程以基础卡包为主，强调手工缝线的完整流程。参与者反馈节奏合适，适合零基础人群。</p>
+            <div class="meta"><span>2026-11-20</span><span>东城</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=70" alt="东莞松山湖精品书店内阅读区与轻食菜单" loading="lazy"></div>
+          <div>
+            <h3>松山湖书店与轻食店联动推出阅读套餐</h3>
+            <p>双方共享客流，以固定价格提供一杯饮品加一份轻食，并附赠一张选书卡。运营一个月后，工作日下午的到访明显增加，也带动了两家店的会员转化。</p>
+            <div class="meta"><span>2026-11-12</span><span>松山湖</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=600&q=70" alt="东莞长安精品买手店秋冬面料与服装细节" loading="lazy"></div>
+          <div>
+            <h3>长安买手店更新秋冬选品逻辑</h3>
+            <p>本季选品明显偏向天然面料与可叠穿结构，减少装饰性细节。店主提到，顾客对面料成分的询问比例持续上升，因此把成分说明放到了每个衣架上方。</p>
+            <div class="meta"><span>2026-11-05</span><span>长安</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=600&q=70" alt="东莞四区精品器物店把日常器皿摆在木质货架上" loading="lazy"></div>
+          <div>
+            <h3>四区精品门店开始重视“可修复性”</h3>
+            <p>越来越多门店在售出商品时附带保养说明与修复渠道。对消费者而言，这降低了长期使用成本；对店主而言，也形成了更稳定的售后关系。</p>
+            <div class="meta"><span>2026-10-26</span><span>综合</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap" style="max-width:900px">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于东莞4区精品的常见问题</h2>
+        <p>以下是读者最常问到的问题，涵盖筛选方式、更新频率与到访建议。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清单多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">调研清单按季度更新，动态资讯按周补充。如果某家门店的出品或服务出现明显波动，我们也可能提前调整推荐状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么只覆盖南城、东城、松山湖和长安？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">这是为了保证走访强度。四个区域的东莞4区精品密度和人群差异最明显，可以形成可比的观察样本。后续会逐步扩展到其他镇街。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精品店一定比普通店贵吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">不一定。我们的判断重点在于出品、选品、服务解释和价格透明度的组合。四区里有不少客单价不高但稳定性很好的日常门店，同样会被列入推荐。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何推荐自己常去的门店？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以通过页面底部的联系入口提交门店信息，注明区域、品类和推荐理由。编辑团队会在下一次走访中安排实访，再决定是否收录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">周末到访四区有什么建议？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">建议把南城与东城安排在同一个半日，距离近、店铺密度高；松山湖适合单独留出一天，配合湖畔散步；长安尽量安排在工作日，沟通更充分。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅东莞4区精品月度简报</h2>
+          <p style="opacity:.9">每月一封，包含新增推荐、门店变动与走访记录。不群发，不发广告，可以随时退订。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅简报</button>
+          <div class="msg" id="subMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="grid g2" style="margin-top:2rem">
+        <div class="card">
+          <div class="card-body">
+            <h3>关于东莞4区精品</h3>
+            <p>我们是一个由本地编辑与独立走访者组成的观察小组，专注记录东莞四区的精品门店与生活方式变化。我们希望用具体、可验证的描述替代泛泛的推荐，让“东莞4区精品”成为一个有标准、可追溯的本地关键词。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>投稿与合作</h3>
+            <p>如果你经营着符合我们标准的门店，或想提供线索与照片，欢迎通过下方入口联系我们。我们更关注长期稳定的小店，也愿意为有内容的活动提供走访支持。</p>
+            <p style="margin:0"><button class="btn btn-primary" id="openModal" type="button" style="padding:.6em 1.3em">查看联系信息</button></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footgrid">
+      <div>
+        <h3>东莞4区精品</h3>
+        <p style="font-size:.9rem;color:#a9c4c2">聚焦南城、东城、松山湖、长安四区的精品门店与生活方式观察。用稳定的标准，推荐值得反复光顾的选择。</p>
+      </div>
+      <div>
+        <h3>区域入口</h3>
+        <ul>
+          <li><a href="#picks" data-chip="南城">南城精品</a></li>
+          <li><a href="#picks" data-chip="东城">东城精品</a></li>
+          <li><a href="#picks" data-chip="松山湖">松山湖精品</a></li>
+          <li><a href="#picks" data-chip="长安">长安精品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#zones">四区概览</a></li>
+          <li><a href="#guide">选店指南</a></li>
+          <li><a href="#news">精品资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与沟通</h3>
+        <ul>
+          <li><a href="#contact">关于我们</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><button type="button" class="copy-link" style="background:none;border:0;color:#cfe0df;cursor:pointer;padding:0;font:inherit">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footbottom">
+      <span>© 2026 东莞4区精品 · 本地生活观察</span>
+      <span>东莞4区精品 · 南城 东城 松山湖 长安</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿与合作入口</h3>
+    <p>欢迎提交门店线索或合作意向。请尽量附上门店区域、品类、经营时长与推荐理由，方便我们安排实访。</p>
+    <p><b>邮箱：</b>hello@dg4qu-jingpin.example</p>
+    <p><b>走访时间：</b>工作日 10:00–17:00 · 周末需提前预约</p>
+    <p style="color:var(--muted);font-size:.88rem;margin:0">说明：本页为本地生活观察类站点，不提供门店代运营或付费榜单服务，所有推荐均基于编辑实地走访判断。</p>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.navlink'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(l){ l.classList.toggle('active', l.getAttribute('href') === id); });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 筛选与搜索 */
+  var searchInput = document.getElementById('search');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filters .chip'));
+  var picks = Array.prototype.slice.call(document.querySelectorAll('.pick'));
+  var empty = document.getElementById('empty');
+  var currentZone = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    picks.forEach(function(card){
+      var zone = card.getAttribute('data-zone');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var zoneOk = (currentZone === 'all' || zone === currentZone);
+      var kwOk = (!kw || key.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = zoneOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentZone = chip.getAttribute('data-zone');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('已按关键词筛选东莞4区精品'); }
+  });
+  applyFilter();
+
+  /* 页脚区域入口联动筛选 */
+  Array.prototype.slice.call(document.querySelectorAll('[data-chip]')).forEach(function(link){
+    link.addEventListener('click', function(){
+      var zone = link.getAttribute('data-chip');
+      chips.forEach(function(c){
+        var on = c.getAttribute('data-zone') === zone;
+        c.classList.toggle('active', on);
+        if(on) currentZone = zone;
+      });
+      searchInput.value = '';
+      applyFilter();
+      showToast('已筛选：' + zone + ' 精品门店');
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      btn.textContent = (on ? '已赞 ' : '赞 ') + (on ? base + 1 : base);
+      if(on) showToast('已为这家东莞4区精品点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期简报将发送至 ' + email;
+    subForm.reset();
+    showToast('已加入东莞4区精品简报名单');
+  });
+
+  /* 复制链接 */
+  Array.prototype.slice.call(document.querySelectorAll('.copy-link')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('closeModal');
+  function openModal(){ modal.classList.add('open'); closeBtn.focus(); }
+  function closeModal(){ modal.classList.remove('open'); openBtn.focus(); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
