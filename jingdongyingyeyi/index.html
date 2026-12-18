@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精冻影业_精冻影业影视制作_精冻影业AI影像出品</title>
+<meta name="description" content="精冻影业专注影视制作与AI影像出品，提供品牌短片、纪录影像、虚拟制片与后期视效服务，以精工品质打磨每一帧光影。">
+<meta name="keywords" content="精冻影业,影视制作,AI影像出品,品牌短片,虚拟制片,后期视效">
+<meta property="og:title" content="精冻影业_精冻影业影视制作_精冻影业AI影像出品">
+<meta property="og:description" content="精冻影业专注影视制作与AI影像出品，提供品牌短片、纪录影像、虚拟制片与后期视效服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1b4d6b;
+  --brand-2:#2f7d95;
+  --brand-3:#5cb8c9;
+  --accent:#e8734a;
+  --ink:#12212c;
+  --ink-2:#324a5a;
+  --muted:#6a8093;
+  --line:#dbe6ec;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(18,33,44,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand-3);color:#08202b;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand-2),var(--accent));z-index:999;transition:width .12s linear;}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:80;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.08em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:4px;background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 3px rgba(92,184,201,.25);
+}
+nav.main{margin-left:auto;}
+nav.main ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;}
+nav.main a{font-weight:600;color:var(--ink-2);border-bottom:2px solid transparent;padding-bottom:.2rem;}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-color:var(--accent);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1.05rem;cursor:pointer;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font-size:.9rem;
+  width:13rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:0;box-shadow:0 0 0 3px rgba(92,184,201,.22);}
+
+/* Hero */
+.hero{
+  position:relative;color:#eaf5f9;overflow:hidden;
+  background:radial-gradient(1200px 520px at 18% -10%,#2f7d95 0%,rgba(47,125,149,0) 62%),linear-gradient(160deg,#123243 0%,#1b4d6b 55%,#256a83 100%);
+}
+.hero .wrap{padding:4.2rem 0 4.6rem;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.02em;}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.18rem);max-width:46rem;color:#d3e8f0;}
+.eyebrow{
+  display:inline-block;border:1px solid rgba(92,184,201,.6);color:#bfe6ef;border-radius:999px;
+  padding:.25rem .9rem;font-size:.82rem;letter-spacing:.16em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;cursor:pointer;border:0;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1408;box-shadow:0 10px 24px rgba(232,115,74,.35);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#2a1408;box-shadow:0 14px 28px rgba(232,115,74,.45);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf5f9;border:1px solid rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:2.6rem;}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1.1rem;}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats span{font-size:.86rem;color:#c3dee8;}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .5rem;letter-spacing:.01em;}
+.sec-head p{color:var(--muted);margin:0;max-width:52rem;}
+.section-alt{background:linear-gradient(180deg,#eef5f8,#f7fbfc);}
+
+/* 网格卡片 */
+.grid{display:grid;gap:1.2rem;}
+.g-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
+.g-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(18,33,44,.14);border-color:var(--brand-3);}
+.card h3{font-size:1.1rem;margin:.2rem 0 .5rem;}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem;}
+.tag{
+  display:inline-block;background:rgba(47,125,149,.1);color:var(--brand);border-radius:999px;
+  padding:.12rem .65rem;font-size:.78rem;font-weight:700;letter-spacing:.04em;
+}
+.meta{color:var(--muted);font-size:.82rem;}
+.thumb{
+  border-radius:12px;overflow:hidden;margin:-.3rem -.3rem .9rem;background:#dfeaf0;
+}
+.thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .35s ease;}
+.card:hover .thumb img{transform:scale(1.04);}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty{padding:1.6rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none;}
+.empty.show{display:block;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.35rem;width:14px;height:14px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(92,184,201,.25);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;}
+.timeline .when{font-weight:800;color:var(--brand);margin-right:.5rem;}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.4rem;}
+.metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center;}
+.metric b{display:block;font-size:1.7rem;color:var(--brand);}
+.metric span{font-size:.85rem;color:var(--muted);}
+
+/* FAQ */
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;margin-bottom:.7rem;
+  transition:border-color .2s ease;
+}
+details.faq[open]{border-color:var(--brand-3);}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"＋";color:var(--brand-2);font-weight:800;}
+details.faq[open] summary::after{content:"－";}
+details.faq .answer{padding:0 0 1rem;color:var(--ink-2);font-size:.95rem;}
+
+/* 互动按钮 */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.84rem;
+  color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .18s ease;display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{border-color:var(--accent);color:var(--accent);}
+.act.on{background:var(--accent);border-color:var(--accent);color:#2a1408;}
+.act.like.on{background:#e8734a;color:#2a1408;}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;
+  background:var(--ink);color:#e6f2f7;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(18,33,44,.3);z-index:200;transition:opacity .25s ease,transform .25s ease;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(9,24,33,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:150;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,94vw);box-shadow:0 24px 60px rgba(8,20,28,.35);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.98);opacity:.4;}to{transform:none;opacity:1;}}
+.modal-box h3{margin:0 0 .6rem;}
+.modal-box p{color:var(--ink-2);font-size:.94rem;}
+.modal-box label{display:block;font-size:.88rem;font-weight:700;margin:.7rem 0 .3rem;}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem;color:var(--ink);
+}
+.modal-box textarea{min-height:96px;resize:vertical;}
+.modal-close{
+  float:right;border:0;background:#eef5f8;color:var(--ink-2);border-radius:50%;width:32px;height:32px;font-size:1rem;cursor:pointer;
+}
+
+/* 页脚 */
+footer.site{background:#0f2c3a;color:#c2dbe4;padding:3rem 0 1.6rem;margin-top:1rem;}
+footer.site h4{margin:0 0 .7rem;color:#fff;font-size:1rem;letter-spacing:.04em;}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+footer.site li{margin-bottom:.4rem;color:#a9c8d4;}
+footer.site a{color:#c2dbe4;}
+footer.site a:hover{color:var(--brand-3);}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.6rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8fb2c0;text-align:center;}
+
+/* 回到顶部 */
+#top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:120;box-shadow:0 10px 24px rgba(18,33,44,.28);
+}
+#top-btn.show{opacity:1;pointer-events:auto;}
+#top-btn:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .search-box input{width:10rem;}
+  nav.main ul{gap:.9rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 16px 30px rgba(18,33,44,.12);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 1rem 1rem;}
+  nav.main li{border-bottom:1px solid var(--line);}
+  nav.main a{display:block;padding:.8rem 0;border:0;}
+  .search-box{display:none;}
+  .hero .wrap{padding:2.8rem 0 3rem;}
+  section{padding:2.4rem 0;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .btn{width:100%;justify-content:center;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"精冻影业",
+  "alternateName":"Jingdong Film Studio",
+  "description":"精冻影业为影视制作与AI影像出品机构，业务涵盖品牌短片、纪录影像、虚拟制片与后期视效。",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "knowsAbout":["影视制作","AI影像出品","虚拟制片","后期视效","品牌短片"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商务合作",
+    "telephone":"+86-755-8888-1024",
+    "email":"film@jingdongstudio.cn",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="精冻影业首页"><span class="dot" aria-hidden="true"></span>精冻影业</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于精冻</a></li>
+        <li><a href="#services">影像服务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#process">制片流程</a></li>
+        <li><a href="#news">影像纪事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="navSearch" class="meta" style="white-space:nowrap;">站内搜索</label>
+      <input id="navSearch" type="search" placeholder="搜索作品或服务" aria-label="搜索作品或服务">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="eyebrow">FINEFROST FILM STUDIO</span>
+      <h1 id="heroTitle">精冻影业：以精密流程冻结时间，用影像讲好每一个故事</h1>
+      <p class="lead">精冻影业成立于2014年，是一家以影视制作为核心、以AI影像出品与技术视效为两翼的影像机构。我们从剧本开发、拍摄执行到后期视效全链路自营，把“精工”与“冷冻般稳定的现场控制”作为海内外客户信赖的底层能力。无论是一支三十秒的品牌短片、一部九十秒的纪录短片，还是一条需要虚拟制片的长镜头，精冻影业的团队都能在可控预算与可控周期内交付看得见的质感。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看代表作品</a>
+        <a class="btn btn-ghost" href="#contact">预约制作咨询</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>12 年</b><span>影视制作经验沉淀</span></div>
+        <div><b>680+</b><span>已交付影片与短片</span></div>
+        <div><b>46</b><span>合作品牌与机构客户</span></div>
+        <div><b>9 项</b><span>行业影像奖项与提名</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section-alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">关于精冻影业：把“精”与“冻”做成制作标准</h2>
+        <p>“精”指精工细作，“冻”指把现场状态冻结在最佳一帧。精冻影业将这两个字拆解成可复用的制作标准，写进每一次开机前的筹备清单。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <h3>精工：把不确定性压到最低</h3>
+          <p>精冻影业在每一个项目开机前都要完成三轮筹备会：创意锁定、技术预演、风险清单。摄影机、镜头组、灯光方案、演员档期、天气预案被逐项核对，确保开机第一块场记板落下时，现场所有人都在同一个节奏上。对客户而言，这意味着预算不会在拍摄期反复追加，周期不会因为一个环节卡壳而整体推迟。</p>
+          <p>精冻影业的技术团队长期维护一套自有的设备与流程档案，从机身色彩管理到素材备份路径都有明确规范。素材在拍摄当日即完成双备份与代理转码，后期团队第二天就能开始粗剪，让创作讨论建立在真实画面之上，而不是想象。</p>
+        </article>
+        <article class="card">
+          <h3>冻感：让影像有可触摸的质地</h3>
+          <p>精冻影业的调色与美术部门擅长一种被内部称为“冷调暖核”的视觉语言：画面整体干净通透，冷色承担空间与秩序，暖色集中在人物、产品与情绪点。这种处理方式让产品广告不显廉价，让纪录影像不显沉闷，也让同一品牌在不同片长、不同平台上的物料保持统一识别。</p>
+          <p>我们相信影像的高级感来自克制。精冻影业在后期阶段会主动做减法：删掉不服务叙事的镜头，收掉喧宾夺主的特效，让节奏与留白成为讲述的一部分。这是精冻影业对“好影片”的判断标准。</p>
+        </article>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>3 轮</b><span>开机前筹备核对</span></div>
+        <div class="metric"><b>48 小时</b><span>合作期内响应时效</span></div>
+        <div class="metric"><b>4K/8K</b><span>主流交付规格</span></div>
+        <div class="metric"><b>100%</b><span>自营后期视效</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="servicesTitle">精冻影业影像服务：从一支短片到一套年度内容</h2>
+        <p>精冻影业不提供模板化报价单，而是先理解要解决的问题，再决定用什么样的影像形式解决它。下面是我们在实际项目中最常被需要的六类服务。</p>
+      </div>
+      <div class="filters" id="serviceFilters" role="group" aria-label="服务分类筛选">
+        <button class="chip active" data-cat="all">全部服务</button>
+        <button class="chip" data-cat="brand">品牌短片</button>
+        <button class="chip" data-cat="doc">纪录影像</button>
+        <button class="chip" data-cat="ai">AI影像</button>
+        <button class="chip" data-cat="vp">虚拟制片</button>
+      </div>
+      <div class="grid g-3" id="serviceGrid">
+        <article class="card service" data-cat="brand">
+          <span class="tag">品牌短片</span>
+          <h3>品牌形象片与产品广告</h3>
+          <p>面向新品发布、品牌升级与年度传播的品牌形象片。精冻影业从品牌主张出发撰写脚本，把抽象价值翻译成可被镜头捕捉的动作与细节，交付横版与竖版双版本，方便在官网、社交平台与线下大屏同步使用。</p>
+          <p class="meta">常规周期：3 至 6 周</p>
+        </article>
+        <article class="card service" data-cat="doc">
+          <span class="tag">纪录影像</span>
+          <h3>人物与机构纪录短片</h3>
+          <p>精冻影业擅长在有限拍摄日内完成一次真诚的记录。我们提前介入访谈提纲设计，用双机位与轻量灯具还原真实工作场景，保留人物语言中的停顿与方言，让纪录影像的情感浓度高于技术炫技。</p>
+          <p class="meta">常规周期：4 至 8 周</p>
+        </article>
+        <article class="card service" data-cat="ai">
+          <span class="tag">AI影像</span>
+          <h3>AI影像出品与生成辅助</h3>
+          <p>精冻影业的AI影像出品流程把生成式技术放在“分镜预演”与“难以实拍的补镜”两个位置：先用生成画面确认导演意图，再用实拍与合成完成最终成片。我们坚持人工审校每一帧生成内容，避免同质化视觉与明显瑕疵。</p>
+          <p class="meta">常规周期：2 至 5 周</p>
+        </article>
+        <article class="card service" data-cat="vp">
+          <span class="tag">虚拟制片</span>
+          <h3>虚拟制片与实时合成</h3>
+          <p>针对需要在棚内完成外景气氛的项目，精冻影业提供LED背景、实时跟踪与灯光联动的虚拟制片方案，让演员在拍摄现场就看到最终背景，减少后期补拍成本，也让光线关系更自然可信。</p>
+          <p class="meta">常规周期：5 至 9 周</p>
+        </article>
+        <article class="card service" data-cat="brand">
+          <span class="tag">后期视效</span>
+          <h3>后期视效与调色交付</h3>
+          <p>精冻影业自营后期线覆盖跟踪、抠像、数字环境延展、粒子与产品场景重建，并完成统一的色彩管理。所有交付成片按平台规格输出，包含字幕版、无字幕版与多语配音版素材比例规范。</p>
+          <p class="meta">常规周期：2 至 4 周</p>
+        </article>
+        <article class="card service" data-cat="doc">
+          <span class="tag">内容运维</span>
+          <h3>年度内容企划与拍摄排期</h3>
+          <p>为需要长期输出内容品牌的客户提供年度企划：把全年传播节点拆成拍摄批次，集中一次拍摄、分批剪辑上线，既降低单条内容成本，也让精冻影业团队与客户的沟通更加连续。</p>
+          <p class="meta">服务形式：季度或年度合作</p>
+        </article>
+      </div>
+      <p class="empty" id="serviceEmpty">没有找到匹配的服务，请尝试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="works" class="section-alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="worksTitle">精冻影业代表作品</h2>
+        <p>以下项目均由精冻影业团队完成策划、拍摄与后期交付，涵盖品牌、纪录与虚拟制片等方向。可点击卡片内的按钮查看互动状态。</p>
+      </div>
+      <div class="grid g-3" id="workGrid">
+        <article class="card work" data-title="霜线 城市清洁纪录短片 纪录影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" alt="精冻影业纪录短片《霜线》拍摄现场，摄影机对准清晨城市街道" loading="lazy"></div>
+          <span class="tag">纪录影像</span>
+          <h3>《霜线》：一支关于清晨保洁队的纪录短片</h3>
+          <p>凌晨四点的城市街道上，精冻影业用七天时间跟拍了十二位保洁工作者。影片以环境声为主，几乎没有旁白，最终在观众席留下了长时间安静的掌声。</p>
+          <div class="actions">
+            <button class="act like" data-base="128">♡ 点赞 <span class="n">128</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-link="#works">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card work" data-title="冷萃时刻 饮品品牌短片 品牌短片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=60" alt="精冻影业饮品品牌短片拍摄现场，凝露杯壁与冷调灯光" loading="lazy"></div>
+          <span class="tag">品牌短片</span>
+          <h3>《冷萃时刻》：一支卖质感的饮品品牌片</h3>
+          <p>精冻影业用微距与高速摄影拆解冰、水、咖啡液的相遇。全片不出现人物正脸，把注意力交还给产品本身，上线两周内成为客户年度使用率最高的品牌物料。</p>
+          <div class="actions">
+            <button class="act like" data-base="96">♡ 点赞 <span class="n">96</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-link="#works">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card work" data-title="未落的雪 AI影像实验 短片 AI影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=800&q=60" alt="精冻影业AI影像短片《未落的雪》画面，雪雾中的城市天际线" loading="lazy"></div>
+          <span class="tag">AI影像</span>
+          <h3>《未落的雪》：AI影像预演与实拍融合实验</h3>
+          <p>精冻影业先以AI影像生成完成全片分镜预演，再以实拍完成主体段落，把生成画面作为环境与光影参考，最终合成出低成本但高完成度的城市雪景。</p>
+          <div class="actions">
+            <button class="act like" data-base="154">♡ 点赞 <span class="n">154</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-link="#works">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card work" data-title="棚内极地 虚拟制片 长镜头 虚拟制片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="精冻影业虚拟制片项目，棚内LED背景与轨道摄影机" loading="lazy"></div>
+          <span class="tag">虚拟制片</span>
+          <h3>《棚内极地》：一条没有出棚的长镜头</h3>
+          <p>这条七十秒长镜头需要在同一空间内完成从室内到雪原的转场。精冻影业以虚拟制片方案在棚内完成背景延展，演员一气呵成，后期几乎无需补拍。</p>
+          <div class="actions">
+            <button class="act like" data-base="87">♡ 点赞 <span class="n">87</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-link="#works">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card work" data-title="慢火 老店纪录 短片 纪录影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1547584370-2cc98b8b8dc8?auto=format&fit=crop&w=800&q=60" alt="精冻影业纪录短片《慢火》拍摄老店厨房，蒸汽与暖色灯光" loading="lazy"></div>
+          <span class="tag">纪录影像</span>
+          <h3>《慢火》：记录一家开了四十年的老店</h3>
+          <p>精冻影业用三个拍摄日记录老店的一天，从采购、备料到打烊。影片没有刻意煽情，却让每一位看过的人都想立刻买张车票去吃一次。</p>
+          <div class="actions">
+            <button class="act like" data-base="112">♡ 点赞 <span class="n">112</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-link="#works">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card work" data-title="零点发布会 品牌短片 竖版 品牌短片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=60" alt="精冻影业品牌短片《零点发布会》拍摄现场，竖版构图与舞台灯光" loading="lazy"></div>
+          <span class="tag">品牌短片</span>
+          <h3>《零点发布会》：横竖双版的发布物料</h3>
+          <p>同一场发布会，精冻影业同步产出横版主片与竖版短剪。团队在分镜阶段就为两种画幅分别设计构图，避免后期粗暴裁切带来的信息损失。</p>
+          <div class="actions">
+            <button class="act like" data-base="74">♡ 点赞 <span class="n">74</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-link="#works">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="workEmpty">暂无匹配的作品，请更换关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="processTitle">精冻影业制片流程：五个阶段，一次开机</h2>
+        <p>流程不是限制创作，而是让创作有边界。精冻影业把项目拆成五个阶段，每个阶段都有明确的交付物与确认节点，客户始终清楚项目走到了哪一步。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3><span class="when">阶段一</span>需求梳理与创意提案</h3>
+          <p>精冻影业与客户完成一次深度访谈，明确传播目标、投放平台、受众与预算区间，随后提交创意方向与参考片单。此阶段不急于报价，先把“要拍什么、为什么拍”讲清楚。</p>
+        </li>
+        <li>
+          <h3><span class="when">阶段二</span>剧本、分镜与技术预演</h3>
+          <p>确定方向后进入文案与分镜阶段。精冻影业同步输出镜头表与设备清单，必要时以AI影像或简模预演关键镜头，提前暴露风险，减少现场试错。</p>
+        </li>
+        <li>
+          <h3><span class="when">阶段三</span>筹备与开机执行</h3>
+          <p>完成选角、勘景、器材调度与拍摄计划排布。拍摄现场由精冻影业现场制片统一节奏，每个镜头拍完即回放确认，数据当场备份，避免返工。</p>
+        </li>
+        <li>
+          <h3><span class="when">阶段四</span>剪辑、视效与调色</h3>
+          <p>精冻影业先交付粗剪确认结构，再进入精剪与视效合成，最后统一调色。客户可在每一轮提出修改意见，我们保留完整的版本记录，保证沟通可追溯。</p>
+        </li>
+        <li>
+          <h3><span class="when">阶段五</span>多规格交付与传播建议</h3>
+          <p>成片按平台规格分别输出，并附上字幕文件与封面帧建议。精冻影业还会结合过往项目经验，给出投放节奏与二次剪辑的实用建议。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news" class="section-alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">精冻影业影像纪事</h2>
+        <p>来自精冻影业项目现场与行业观察的动态记录，持续更新。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="tag">现场手记</span>
+          <h3>凌晨四点的《霜线》拍摄日记</h3>
+          <p>为了拍到第一班清扫车驶过街口，精冻影业团队连续三天凌晨出工。低温让电池衰减加速，现场改用保温套与备用电池轮替，才保证了那条长达四十秒的连续跟拍。</p>
+          <p class="meta">2026年11月 · 精冻影业纪录组</p>
+        </article>
+        <article class="card">
+          <span class="tag">技术观察</span>
+          <h3>AI影像预演：把预算花在刀刃上</h3>
+          <p>精冻影业在近两年的项目中，把AI影像主要用在分镜阶段。生成画面能帮助客户直观理解导演意图，减少因想象偏差导致的返工，从而把实拍预算集中在真正决定质感的环节。</p>
+          <p class="meta">2026年10月 · 精冻影业技术组</p>
+        </article>
+        <article class="card">
+          <span class="tag">项目复盘</span>
+          <h3>一条长镜头背后的虚拟制片方案</h3>
+          <p>《棚内极地》的长镜头如果外拍，需要跨越三个季节。精冻影业选择棚内虚拟制片，把背景延展放进拍摄现场，最终在两天内完成全部拍摄，节省了可观的机动成本。</p>
+          <p class="meta">2026年9月 · 精冻影业制片组</p>
+        </article>
+        <article class="card">
+          <span class="tag">团队动态</span>
+          <h3>精冻影业后期中心完成色彩流程升级</h3>
+          <p>新的色彩管理流程覆盖从素材转码到最终输出的全链路，精冻影业后期中心可以在同一工程内管理多平台交付版本，减少重复调色带来的一致性偏差。</p>
+          <p class="meta">2026年8月 · 精冻影业后期组</p>
+        </article>
+        <article class="card">
+          <span class="tag">行业观察</span>
+          <h3>竖版叙事正在改变分镜方式</h3>
+          <p>当同一支影片需要在横屏与竖屏同时成立，分镜就不能只在后期裁切中解决。精冻影业在方案阶段即并行设计两种画幅的构图，让人物关系在小屏上同样清晰。</p>
+          <p class="meta">2026年7月 · 精冻影业创意组</p>
+        </article>
+        <article class="card">
+          <span class="tag">幕后分享</span>
+          <h3>《慢火》的声音设计为什么只用环境声</h3>
+          <p>老店的锅铲声、水声与说话声本身已经足够有层次。精冻影业声音团队决定放弃配乐推情绪，把观众直接放进厨房，让影像自己完成讲述。</p>
+          <p class="meta">2026年6月 · 精冻影业声音组</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于精冻影业的常见问题</h2>
+        <p>点击问题即可展开答案。</p>
+      </div>
+      <details class="faq">
+        <summary>一支品牌短片从启动到交付大概需要多久？</summary>
+        <div class="answer">常规品牌形象片的完整周期为三至六周，包含创意提案、分镜、筹备、拍摄与后期。若涉及虚拟制片或复杂视效，精冻影业通常会预留更长的后期时间，并在签约前给出明确的节点表。</div>
+      </details>
+      <details class="faq">
+        <summary>精冻影业的AI影像出品会不会让成片显得千篇一律？</summary>
+        <div class="answer">不会。精冻影业把AI影像主要放在分镜预演与难以实拍的补镜环节，主体内容仍以实拍为主，并由人工筛选、修整每一帧。我们更看重生成技术带来的效率提升，而不是替代真实的拍摄质感。</div>
+      </details>
+      <details class="faq">
+        <summary>异地拍摄时，精冻影业如何控制成本？</summary>
+        <div class="answer">精冻影业会先评估能否以集中拍摄替代多次往返，把同一批场景合并到连续拍摄日完成；设备以精选租赁清单为主，避免冗余器材进场。预算表会明确列出可调整项，便于客户决策。</div>
+      </details>
+      <details class="faq">
+        <summary>成片可以交付哪些规格？</summary>
+        <div class="answer">精冻影业按需交付横版与竖版成片，常见规格包括4K与8K，配合平台要求输出不同码率与封装格式，并附上字幕文件与封面帧建议，方便客户直接投放。</div>
+      </details>
+      <details class="faq">
+        <summary>项目修改次数有限制吗？</summary>
+        <div class="answer">粗剪与精剪阶段各包含约定轮次的修改，超出部分按实际情况协商。精冻影业会在每一轮确认时记录修改点，避免同一问题反复出现。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact" class="section-alt" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="contactTitle">与精冻影业开启一次影像合作</h2>
+        <p>告诉我们你的传播目标、投放平台与大致时间，精冻影业会在四十八小时内回复一份初步思路。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <h3>商务合作方式</h3>
+          <p>电话：+86-755-8888-1024（工作日 09:30–18:30）</p>
+          <p>邮箱：film@jingdongstudio.cn</p>
+          <p>地址：深圳市南山区影像创意园 B 座 5 层 精冻影业</p>
+          <p class="meta">精冻影业也承接跨城与海外拍摄项目的制片统筹，欢迎提前沟通档期。</p>
+        </article>
+        <article class="card">
+          <h3>快速提交需求</h3>
+          <p>点击下方按钮填写项目类型、周期与预算区间，精冻影业制片人会根据内容类型安排对口团队跟进。</p>
+          <div class="actions" style="margin-top:1rem;">
+            <button class="btn btn-primary" id="openContact" type="button">填写项目需求</button>
+            <button class="act" id="shareBtn" type="button">分享提示</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>精冻影业</h4>
+        <p style="font-size:.9rem;color:#a9c8d4;">精冻影业专注影视制作与AI影像出品，以精工流程与稳定现场交付每一帧影像。</p>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li>品牌形象片制作</li>
+          <li>纪录影像拍摄</li>
+          <li>AI影像预演与出品</li>
+          <li>虚拟制片与后期视效</li>
+        </ul>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于精冻</a></li>
+          <li><a href="#services">影像服务</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>film@jingdongstudio.cn</li>
+          <li>+86-755-8888-1024</li>
+          <li>深圳市南山区影像创意园 B 座</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 精冻影业 · 影像制作与AI影像出品 · 本页内容用于品牌展示与业务说明</p>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeContact" aria-label="关闭">✕</button>
+    <h3 id="contactModalTitle">提交项目需求</h3>
+    <p>填写以下信息，精冻影业制片人会尽快与你联系。</p>
+    <label for="cName">称呼</label>
+    <input id="cName" type="text" placeholder="请输入你的称呼">
+    <label for="cType">项目类型</label>
+    <input id="cType" type="text" placeholder="如：品牌形象片 / 纪录短片 / 虚拟制片">
+    <label for="cNote">需求说明</label>
+    <textarea id="cNote" placeholder="传播目标、投放平台、期望周期与预算区间"></textarea>
+    <div class="actions" style="margin-top:1rem;">
+      <button class="btn btn-primary" id="submitContact" type="button">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},1900);
+  }
+
+  /* 顶部进度条 */
+  var progress=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    var p=max>0?(h.scrollTop/max)*100:0;
+    progress.style.width=p+'%';
+    var topBtn=document.getElementById('top-btn');
+    if(h.scrollTop>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 服务分类筛选 */
+  var chips=document.querySelectorAll('#serviceFilters .chip');
+  var services=document.querySelectorAll('#serviceGrid .service');
+  var serviceEmpty=document.getElementById('serviceEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var cat=chip.getAttribute('data-cat');
+      var shown=0;
+      services.forEach(function(card){
+        var match=(cat==='all'||card.getAttribute('data-cat')===cat);
+        card.style.display=match?'':'none';
+        if(match){shown++;}
+      });
+      serviceEmpty.classList.toggle('show',shown===0);
+    });
+  });
+
+  /* 站内搜索：过滤作品与服务 */
+  var searchInput=document.getElementById('navSearch');
+  var workEmpty=document.getElementById('workEmpty');
+  function doSearch(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var works=document.querySelectorAll('#workGrid .work');
+    var wShown=0;
+    works.forEach(function(card){
+      var text=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var match=!q||text.indexOf(q)>-1;
+      card.style.display=match?'':'none';
+      if(match){wShown++;}
+    });
+    workEmpty.classList.toggle('show',wShown===0);
+    var sShown=0;
+    var activeCat=(document.querySelector('#serviceFilters .chip.active')||{getAttribute:function(){return 'all';}}).getAttribute('data-cat');
+    services.forEach(function(card){
+      var text=card.textContent.toLowerCase();
+      var match=(activeCat==='all'||card.getAttribute('data-cat')===activeCat)&&(!q||text.indexOf(q)>-1);
+      card.style.display=match?'':'none';
+      if(match){sShown++;}
+    });
+    serviceEmpty.classList.toggle('show',sShown===0);
+  }
+  searchInput.addEventListener('input',function(){
+    doSearch();
+    if((searchInput.value||'').trim().length>0){
+      document.getElementById('works').scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('#workGrid .act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.n');
+      var on=btn.classList.toggle('on');
+      var n=parseInt(span.textContent,10)||0;
+      span.textContent=on?n+1:n-1;
+      btn.firstChild.nodeValue=on?'♥ 已赞 ':'♡ 点赞 ';
+    });
+  });
+  document.querySelectorAll('#workGrid .act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+  });
+  document.querySelectorAll('#workGrid .act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.getAttribute('data-link')||'#works';
+      var url=location.origin+location.pathname+link;
+      var done=function(){toast('链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    toast('已生成分享提示：可复制当前地址分享给同事');
+  });
+
+  /* 需求弹窗 */
+  var modal=document.getElementById('contactModal');
+  document.getElementById('openContact').addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('cName').focus();
+  });
+  document.getElementById('closeContact').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal){modal.classList.remove('show');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('show')){modal.classList.remove('show');}
+  });
+  document.getElementById('submitContact').addEventListener('click',function(){
+    var name=(document.getElementById('cName').value||'').trim();
+    var type=(document.getElementById('cType').value||'').trim();
+    if(!name||!type){
+      toast('请填写称呼与项目类型');
+      return;
+    }
+    modal.classList.remove('show');
+    toast('需求已收到，精冻影业制片人会尽快联系你');
+    document.getElementById('cName').value='';
+    document.getElementById('cType').value='';
+    document.getElementById('cNote').value='';
+  });
+
+  /* 回到顶部 */
+  document.getElementById('top-btn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
